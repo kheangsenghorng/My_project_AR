@@ -1,0 +1,31 @@
+# =========================
+# Custom Large File Ignore
+# =========================
+
+# Unity iOS Export
+ios/
+app/
+
+# Xcode
+DerivedData/
+*.xcworkspace
+*.xcodeproj
+
+# Apple Frameworks
+*.framework
+
+# macOS
+.DS_Store
+
+# Large Unity Cache
+Library/
+
+# Generated Build Files
+Build/
+Builds/
+
+# Addressable Build Cache
+ServerData/
+
+# Unity Burst Large Files
+*.dylib
